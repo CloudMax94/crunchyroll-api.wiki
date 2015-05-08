@@ -16,7 +16,7 @@ Welcome to the crunchyroll-api wiki!
 - [remove_from_queue](remove_from_queue)
 - [start_session](start_session)
 
-## [Rpc Api](Rpc_Api)
+## [Rpc Api](Rpc-Api)
 - [UserQueue_Add](RpcApiUserQueue_Add)
 - [UserQueue_Delete](RpcApiUserQueue_Delete)
 - [UserQueue_Sort](RpcApiUserQueue_Sort)
