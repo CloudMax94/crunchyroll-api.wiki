@@ -1,6 +1,6 @@
 Sets the playhead of an episode and puts it at the top of your history.
 
-## Input
+## Arguments
 TODO: Add missing inputs
 
 ### cbcallcount

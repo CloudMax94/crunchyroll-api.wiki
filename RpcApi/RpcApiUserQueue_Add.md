@@ -1,6 +1,6 @@
 Add a series to queue
 
-## Input
+## Arguments
 ### group_id
 The id of the series to add to the queue.
 
