@@ -1,5 +1,3 @@
-# Queue
-
 ## Input (GET)
 
 ### Fields

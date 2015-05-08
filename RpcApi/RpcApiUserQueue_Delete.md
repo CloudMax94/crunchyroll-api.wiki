@@ -1,4 +1,3 @@
-# UserQueue_Delete
 Remove a series from queue
 
 ## Input

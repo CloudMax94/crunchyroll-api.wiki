@@ -1,4 +1,3 @@
-# logout
 Logout an account.
 
 ## Input (POST)

@@ -1,4 +1,3 @@
-# start_session
 Starts a new session
 
 ## Input (POST)

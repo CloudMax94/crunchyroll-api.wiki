@@ -1,4 +1,3 @@
-# list_series
 fetches information about series.
 
 ## Input (GET)

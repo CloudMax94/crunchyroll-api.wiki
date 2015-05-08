@@ -1,4 +1,3 @@
-# recently_watched
 Get a list of recently watched media.
 
 ## Input (GET)

@@ -1,4 +1,3 @@
-# info
 fetches information about a media, collection or series.
 
 ## Input (GET)

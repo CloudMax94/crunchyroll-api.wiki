@@ -1,4 +1,3 @@
-# log
 Sets the playhead of an episode (and put it at the top of your history?)
 
 ## Input (POST)

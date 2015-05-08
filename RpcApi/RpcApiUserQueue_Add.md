@@ -1,4 +1,3 @@
-# UserQueue_Add
 Add a series to queue
 
 ## Input

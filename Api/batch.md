@@ -1,4 +1,3 @@
-# batch
 Make multiple API calls in one request.
 
 ## Input (POST)

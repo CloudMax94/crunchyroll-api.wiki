@@ -1,4 +1,3 @@
-# add_to_queue
 Add a series to queue
 
 ## Input (POST)

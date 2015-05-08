@@ -1,4 +1,3 @@
-# remove_from_queue
 Remove a series from queue
 
 ## Input (POST)

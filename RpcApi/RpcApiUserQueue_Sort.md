@@ -1,4 +1,3 @@
-# UserQueue_Sort
 Sorts your queue.
 
 ## Input
