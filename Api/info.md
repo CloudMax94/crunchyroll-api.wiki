@@ -10,9 +10,30 @@ You may only specify one of the following inputs.
 ### series_id
 
 ## Response
-TODO: add response information for media
 
 ### Media
+A data object containing the following properties:
+ - available
+ - available_time
+ - class
+ - description
+ - duration
+ - episode_number
+ - media_id
+ - media_type
+ - name
+ - playhead
+ - premium_only
+ - screenshot_image
+ - series_id
+ - series_name
+
+screenshot_image has the following properties:
+ - wide_url
+ - widestar_url
+ - fwide_url
+
+TODO: Probably more
 
 ### Collection
 A collection object containing the following properties:
