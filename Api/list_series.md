@@ -1,7 +1,6 @@
 fetches information about series.
 
 ## Input (GET)
-
 ### media_type
 - anime
 - drama

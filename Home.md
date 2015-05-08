@@ -1,5 +1,11 @@
 Welcome to the crunchyroll-api wiki!
 
+## Models
+- [Image Set](Image-Set)
+- [Media](Media)
+- [Queue Entry](Queue-Entry)
+- [Series](Series)
+
 ## [Api](Api)
 - [add_to_queue](add_to_queue)
 - [batch](batch)

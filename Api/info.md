@@ -4,34 +4,30 @@ fetches information about a media, collection or series.
 You may only specify one of the following inputs.
 
 ### media_id
-
 ### collection_id
-
 ### series_id
-
 ## Response
-
 ### Media
 A data object containing the following properties:
- - available
- - available_time
- - class
- - description
- - duration
- - episode_number
- - media_id
- - media_type
- - name
- - playhead
- - premium_only
- - screenshot_image
- - series_id
- - series_name
+- available
+- available_time
+- class
+- description
+- duration
+- episode_number
+- media_id
+- media_type
+- name
+- playhead
+- premium_only
+- screenshot_image
+- series_id
+- series_name
 
 screenshot_image has the following properties:
- - wide_url
- - widestar_url
- - fwide_url
+- wide_url
+- widestar_url
+- fwide_url
 
 TODO: Probably more
 

@@ -1,8 +1,6 @@
-The Api is what crunchyroll uses for its applications.
-A session id must always be specified.
+The Api is what crunchyroll uses for its applications. A session id must always be specified.
 
-You call it at `api.crunchyroll.com/{request}.{version}.json?&session_id={sess_id}`
-or `api.crunchyroll.com/{request}.{version}.xml?&session_id={sess_id}`
+You call it at `api.crunchyroll.com/{request}.{version}.json?&session_id={sess_id}` or `api.crunchyroll.com/{request}.{version}.xml?&session_id={sess_id}`
 
 Example: `http://api.crunchyroll.com/queue.0.json?media_types=anime&session_id={sess_id}`
 

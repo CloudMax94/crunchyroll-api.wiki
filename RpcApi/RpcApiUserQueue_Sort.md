@@ -1,7 +1,6 @@
 Sorts your queue.
 
 ## Input
-
 ### group_ids
 An array of the series ids in the order they should be sorted.
 

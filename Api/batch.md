@@ -1,7 +1,6 @@
 Make multiple API calls in one request.
 
 ## Input (POST)
-
 ### requests
 An array of objects formated as a JSON string, with the following properites.
 - method_version - The version of the API request
@@ -9,5 +8,4 @@ An array of objects formated as a JSON string, with the following properites.
 - params - The parameters of the API method.
 
 ## Response
-An array of the response for each request. Each entry is an object with a body
-object and headers array.
+An array of the response for each request. Each entry is an object with a body object and headers array.
