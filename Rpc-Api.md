@@ -1,8 +1,9 @@
-The Rpc Api is what crunchyroll.com uses for its ajax calls.
+The following API is what crunchyroll.com uses for its ajax calls.
 
-You call it at `www.crunchyroll.com/ajax/?req={request}` or `www.crunchyroll.com/xml/?req={request}`
-
-Example: `http://www.crunchyroll.com/ajax/?req=RpcApiMedia_GetRecommendedMedia&media_id=623251`
+Response Type | URL
+------------- | ---------------------------------------
+JSON          | www.crunchyroll.com/ajax/?req={request}
+XML           | www.crunchyroll.com/xml/?req={request}
 
 ## Requests
 - [RpcApiUserQueue_Add](RpcApiUserQueue_Add)

@@ -1,6 +1,6 @@
 Welcome to the crunchyroll-api wiki!
 
-## Models
+## [Models](Models)
 - [Collection](Collection)
 - [Image Set](Image-Set)
 - [Media](Media)
