@@ -1,6 +1,6 @@
 Welcome to the crunchyroll-api wiki!
 
-## Api
+## [Api](Api)
 - [add_to_queue](add_to_queue)
 - [batch](batch)
 - [categories](categories)
@@ -16,7 +16,7 @@ Welcome to the crunchyroll-api wiki!
 - [remove_from_queue](remove_from_queue)
 - [start_session](start_session)
 
-## Rpc Api
+## [Rpc Api](Rpc_Api)
 - [UserQueue_Add](RpcApiUserQueue_Add)
 - [UserQueue_Delete](RpcApiUserQueue_Delete)
 - [UserQueue_Sort](RpcApiUserQueue_Sort)
