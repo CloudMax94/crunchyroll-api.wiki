@@ -1,7 +1,7 @@
 ## Properties
 
 Property      | Type    | Description
-------------- | ------- | 
+------------- | ------- | -----------
 full_url      | String  |
 fwide_url     | String  |
 fwidestar_url | String  |

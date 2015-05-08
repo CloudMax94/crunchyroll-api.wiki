@@ -1,7 +1,7 @@
 ## Properties
 
 Property                 | Type                       | Description
------------------------- | -------------------------- | 
+------------------------ | -------------------------- | -----------
 availability_notes       | String                     |
 available                | Boolean                    |
 available_time           | Timestamp                  |

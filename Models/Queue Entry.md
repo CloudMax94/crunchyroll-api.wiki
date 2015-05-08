@@ -1,7 +1,7 @@
 ## Properties
 
 Property                    | Type             | Description
---------------------------- | ---------------- | 
+--------------------------- | ---------------- | -----------
 last_watched_media          | [Media](Media)   |
 most_likely_media           | [Media](Media)   |
 ordering                    | Integer          |

@@ -1,7 +1,7 @@
 ## Properties
 
 Property         | Type                   | Description
----------------- | ---------------------- | 
+---------------- | ---------------------- | -----------
 class            | String                 |
 collection_count | Integer                |
 description      | String                 |
