@@ -1,6 +1,10 @@
 Make multiple API calls in one request.
 
-## Input (POST)
+Protocol | Method
+-------- | ------
+HTTP     | POST
+
+## Arguments
 ### requests
 An array of objects formated as a JSON string, with the following properites.
 - method_version - The version of the API request

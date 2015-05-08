@@ -1,4 +1,5 @@
 ## Properties
+**Some properties may be unavailable depending on the request.**
 
 Property                    | Type             | Description
 --------------------------- | ---------------- | -----------

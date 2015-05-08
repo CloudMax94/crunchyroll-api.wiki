@@ -1,4 +1,7 @@
+This model is used by the [Queue Entry](Queue-Entry) model.
+
 ## Properties
+**Some properties may be unavailable depending on the request.**
 
 Property         | Type                   | Description
 ---------------- | ---------------------- | -----------

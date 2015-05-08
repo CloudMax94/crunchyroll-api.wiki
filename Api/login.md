@@ -1,6 +1,10 @@
 Log in to the specified account. This will attach the session_id to it.
 
-## Input (POST, HTTPS)
+Protocol | Method
+-------- | ------
+HTTPS    | POST
+
+## Arguments
 ### account
 The account name
 

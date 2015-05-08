@@ -1,6 +1,10 @@
 fetches information about series.
 
-## Input (GET)
+Protocol | Method
+-------- | ------
+HTTP     | GET
+
+## Arguments
 ### media_type
 - anime
 - drama
@@ -15,32 +19,22 @@ fetches information about series.
 - tag:
 - updated
 
-### limit
+### limit (Optional)
 The limit.
 
-### offset
+### offset (Optional)
 The offset.
 
 ## Response
-An array of series objects containing the following properties:
-- class
-- description
-- landscape_image
-- media_type
-- name
-- portrait_image
-- series_id
-- url
+An array of [Series](Series) objects.
 
-landscape_image and portrait_image have the following properties:
-- full_url
-- fwide_url
-- fwidestar_url
-- height
-- large_url
-- medium_url
-- small_url
-- thumb_url
-- wide_url
-- widestar_url
-- width
+| Available [Series](Series) Properties
+| -------------------------------------
+| class
+| description
+| landscape_image
+| media_type
+| name
+| portrait_image
+| series_id
+| url

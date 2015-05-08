@@ -1,4 +1,7 @@
+This model is used by the [Series](Series) and [Media](Media) models.
+
 ## Properties
+**Some properties may be unavailable depending on the request.**
 
 Property      | Type    | Description
 ------------- | ------- | -----------

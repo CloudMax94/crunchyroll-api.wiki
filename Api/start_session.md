@@ -1,6 +1,10 @@
 Starts a new session
 
-## Input (POST)
+Protocol | Method
+-------- | ------
+HTTP     | POST
+
+## Arguments
 ### auth
 The auth of the account that the session should be generated for.
 

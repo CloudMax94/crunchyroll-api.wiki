@@ -1,5 +1,17 @@
-## Input (GET)
-### Fields
+Fetches the queue attached to the session.
+
+Protocol | Method
+-------- | ------
+HTTP     | GET
+
+## Arguments
+### media_types
+- anime
+- drama
+- anime|drama
+
+### Fields (Optional)
+A comma separated list of all fields that should be fetched.
 - image.full_url
 - image.fwide_url
 - image.fwidestar_url
@@ -54,7 +66,7 @@
 - series.media_count
 - series.media_type
 - series.name
-- series.portrait_image 
+- series.portrait_image
 - series.publisher_name
 - series.rating
 - series.series_id
@@ -62,4 +74,4 @@
 - series.year
 
 ## Response
-An array of queue objects containing the specified fields.
+An array of [Queue Entry](Queue-Entry) objects.

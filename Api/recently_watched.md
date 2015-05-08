@@ -1,6 +1,10 @@
 Get a list of recently watched media.
 
-## Input (GET)
+Protocol | Method
+-------- | ------
+HTTP     | GET
+
+## Arguments
 ### media_types
 - anime
 - drama

@@ -1,6 +1,10 @@
 fetches the label and tag of all genres and seasons.
 
-## Input (GET)
+Protocol | Method
+-------- | ------
+HTTP     | GET
+
+## Arguments
 ### media_type
 - anime
 - drama

@@ -1,6 +1,10 @@
 Add a series to queue
 
-## Input (POST)
+Protocol | Method
+-------- | ------
+HTTP     | POST
+
+## Arguments
 ### series_id
 The id of the series to add to the queue.
 
