@@ -12,6 +12,8 @@ HTTP     | GET
 
 ### Fields (Optional)
 A comma separated list of all fields that should be fetched.
+
+the `media.` fields are used by last_watched_media and most_likely_media.
 - image.full_url
 - image.fwide_url
 - image.fwidestar_url
