@@ -5,8 +5,10 @@ Protocol | Method
 HTTP     | POST
 
 ## Arguments
-### auth
+### auth (Optional)
 The auth of the account that the session should be generated for.
+
+If not specified, the session can be attached using the [login](login) api call.
 
 ### duration
 Unknown.
