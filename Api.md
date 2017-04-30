@@ -1,4 +1,4 @@
-The following API is what crunchyroll uses for its applications. A session id must always be specified.
+The following API is what crunchyroll uses for its applications. Session ID can also be specified as a cookie named "sess_id". Many requests require a valid session.
 
 Response Type | URL
 ------------- | ------------------------------------------------------------------
