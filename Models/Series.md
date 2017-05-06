@@ -8,6 +8,7 @@ Property         | Type                   | Description
 class            | String                 |
 collection_count | Integer                | The amount of collections the series has
 description      | String                 | A description of the series
+genres           | String[]               | An array of genres
 in_queue         | Boolean                | Whether or not the series is in the queue
 landscape_image  | [Image Set](Image-Set) | A landscape sized image of the series
 media_count      | Integer                | The amount of media the series has
