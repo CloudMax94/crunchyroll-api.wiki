@@ -65,6 +65,7 @@ the `media.` fields are used by last_watched_media and most_likely_media.
 - series.class
 - series.collection_count
 - series.description
+- series.genres
 - series.in_queue
 - series.landscape_image
 - series.media_count
