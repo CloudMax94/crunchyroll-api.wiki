@@ -57,7 +57,8 @@ the `media.` fields are used by last_watched_media and most_likely_media.
 - last_watched_media_playhead
 - most_likely_media
 - most_likely_media_playhead
-- ordering playhead
+- ordering
+- playhead
 - queue_entry_id
 - series
 - series.class
