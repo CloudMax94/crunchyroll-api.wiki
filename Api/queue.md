@@ -43,6 +43,7 @@ the `media.` fields are used by last_watched_media and most_likely_media.
 - media.media_id
 - media.media_type
 - media.name
+- media.playhead
 - media.premium_available
 - media.premium_available_time
 - media.premium_only
