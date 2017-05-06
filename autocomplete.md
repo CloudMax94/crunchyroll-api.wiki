@@ -5,22 +5,23 @@ Protocol | Method
 HTTP     | GET
 
 ## Arguments
-### q
-The search query
 
 ### media_types
 - anime
 - drama
 - anime|drama
 
+### q
+The search query
+
+### filter (Optional)
+Filter which series properties to include.
+
 ### limit (Optional)
 The limit.
 
 ### offset (Optional)
 The offset.
-
-### filter (Optional)
-Filter which series properties to include.
 
 ## Response
 An array of [Series](Series) objects.
