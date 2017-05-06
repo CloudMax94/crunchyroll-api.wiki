@@ -19,6 +19,9 @@ The limit.
 ### offset (Optional)
 The offset.
 
+### filter (Optional)
+Filter which series properties to include.
+
 ## Response
 An array of [Series](Series) objects.
 
