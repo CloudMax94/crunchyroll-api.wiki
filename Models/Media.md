@@ -23,6 +23,7 @@ free_unavailable_time    | Timestamp                  | When the media becomes/b
 media_id                 | Integer                    | The ID of the media
 media_type               | String                     | What type the media is
 name                     | String                     | The name of the media
+playhead                 | Integer                    | The playhead of the media in seconds
 premium_available        | Boolean                    | Whether or not the media is available for premium members
 premium_available_time   | Timestamp                  | When the media becomes/became available for premium members
 premium_only             | Boolean                    | Whether or not the media is available to premium members only
