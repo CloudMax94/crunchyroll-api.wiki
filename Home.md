@@ -9,6 +9,7 @@ Welcome to the crunchyroll-api wiki!
 
 ## [Api](Api)
 - [add_to_queue](add_to_queue)
+- [autocomplete](autocomplete)
 - [batch](batch)
 - [categories](categories)
 - [info](info)
