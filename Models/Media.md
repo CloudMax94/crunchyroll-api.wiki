@@ -10,7 +10,7 @@ available                | Boolean                    | Whether or not the media
 available_time           | Timestamp                  | When the media becomes/became available
 bif_url                  | String                     |
 class                    | String                     |
-clip                     | String                     |
+clip                     | Boolean                    | Whether or not the media is a clip
 collection_id            | Integer                    | The ID of the collection the media belongs to
 collection_name          | String                     | The name of the collection the media belongs to
 created                  | Timestamp                  | A timestamp of when the media was created
