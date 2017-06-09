@@ -13,6 +13,7 @@ Welcome to the crunchyroll-api wiki!
 - [batch](batch)
 - [categories](categories)
 - [info](info)
+- [list_collections](list_collections)
 - [list_locales](list_locales)
 - [list_media](list_media)
 - [list_series](list_series)
