@@ -8,7 +8,8 @@ HTTP     | GET
 ### series_id
 
 ### sort (Optional)
-"desc" or "asc"
+- asc
+- desc
 
 ### limit (Optional)
 The limit.
