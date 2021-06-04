@@ -1,4 +1,6 @@
-Welcome to the crunchyroll-api wiki!
+**This has not been maintained for several years, and I have no plans of updating it.**
+
+**Documentation may no longer be accurate.**
 
 ## [Models](Models)
 - [Collection](Collection)
